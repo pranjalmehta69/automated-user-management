@@ -1,0 +1,15 @@
+2026-12-08T05:27:06.411177+00:00 Ubuntu USER_MGMT_SCRIPT: Created new group: fissg
+2026-12-08T05:27:37.363965+00:00 Ubuntu USER_MGMT_SCRIPT: Created user 'Rohan', enforced 90-day password policy, and set 750 permissions on /home/Rohan.
+2026-12-08T10:11:40.752096+00:00 Ubuntu USER_MGMT_SCRIPT: Created new group: primary
+2026-12-08T10:11:54.369418+00:00 Ubuntu USER_MGMT_SCRIPT: Created user 'Rahul', enforced 90-day password policy, and set 750 permissions on /home/Rahul.
+2026-12-08T10:12:55.475530+00:00 Ubuntu USER_MGMT_SCRIPT: Forced password reset on next login for 'Rahul'.
+2026-12-08T10:20:32.756948+00:00 Ubuntu USER_MGMT_SCRIPT: Updated ownership to 'pranjalm:pranjalm' and permissions to '750' on '/home/pranjalm/automated-user-management/user_manager.sh'.
+2026-12-08T10:21:33.951328+00:00 Ubuntu USER_MGMT_SCRIPT: Backed up /home/Rohan to ./reports.
+2026-12-08T10:21:34.315373+00:00 Ubuntu USER_MGMT_SCRIPT: Deleted user 'Rohan' and removed home directory.
+2026-12-08T10:22:03.339631+00:00 Ubuntu USER_MGMT_SCRIPT: Created group 'newg'.
+2026-12-08T10:22:19.039834+00:00 Ubuntu USER_MGMT_SCRIPT: Generated user activity report: ./reports/user_activity_report_20261208_102218.txt
+2026-12-08T10:51:04.425163+00:00 Ubuntu USER_MGMT_SCRIPT: Created new group: secondary
+2026-12-08T10:51:20.275912+00:00 Ubuntu USER_MGMT_SCRIPT: Created user 'potato', enforced 90-day password policy, and set 750 permissions on /home/potato.
+2026-12-08T10:52:19.452889+00:00 Ubuntu USER_MGMT_SCRIPT: Added user 'potato' to group 'Rohan'.
+2026-12-08T10:52:35.300533+00:00 Ubuntu USER_MGMT_SCRIPT: Deleted user 'potato' and removed home directory.
+2026-12-08T10:52:38.837534+00:00 Ubuntu USER_MGMT_SCRIPT: Generated user activity report: ./reports/user_activity_report_20261208_105238.txt
